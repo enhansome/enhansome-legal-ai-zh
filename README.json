@@ -15,11 +15,11 @@
             "id": 1129468677,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-28T08:19:17Z",
+            "last_commit": "2026-11-29T17:01:51Z",
             "open_issues": 1,
             "owner": "cat-xierluo",
             "repo": "legal-skills",
-            "stars": 842,
+            "stars": 844,
             "topics": []
           },
           "first_seen": "2026-08-29T01:49:03.285Z"
@@ -159,11 +159,11 @@
             "id": 765083837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T13:45:37Z",
+            "last_commit": "2026-11-29T01:27:59Z",
             "open_issues": 28,
             "owner": "opendatalab",
             "repo": "MinerU",
-            "stars": 84467,
+            "stars": 84500,
             "topics": [
               "ai4science",
               "document-analysis",
@@ -329,7 +329,7 @@
             "open_issues": 7,
             "owner": "cncases",
             "repo": "cases",
-            "stars": 1245,
+            "stars": 1247,
             "topics": [
               "wenshu"
             ]
@@ -822,11 +822,11 @@
             "id": 1204004374,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T15:27:09Z",
+            "last_commit": "2026-11-29T03:59:18Z",
             "open_issues": 21,
             "owner": "handsomestWei",
             "repo": "patent-disclosure-skill",
-            "stars": 13916,
+            "stars": 13928,
             "topics": [
               "chinese",
               "disclosure",
@@ -849,11 +849,11 @@
             "id": 1129468677,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-28T08:19:17Z",
+            "last_commit": "2026-11-29T17:01:51Z",
             "open_issues": 1,
             "owner": "cat-xierluo",
             "repo": "legal-skills",
-            "stars": 842,
+            "stars": 844,
             "topics": []
           },
           "first_seen": "2026-08-29T01:49:03.285Z"
@@ -954,11 +954,11 @@
             "id": 47451451,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T00:35:29Z",
+            "last_commit": "2026-11-29T12:46:18Z",
             "open_issues": 130,
             "owner": "opensanctions",
             "repo": "opensanctions",
-            "stars": 886,
+            "stars": 887,
             "topics": [
               "due-diligence",
               "investigations",
@@ -1074,11 +1074,11 @@
             "id": 1129468677,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-28T08:19:17Z",
+            "last_commit": "2026-11-29T17:01:51Z",
             "open_issues": 1,
             "owner": "cat-xierluo",
             "repo": "legal-skills",
-            "stars": 842,
+            "stars": 844,
             "topics": []
           },
           "first_seen": "2026-08-29T01:49:03.285Z"
@@ -1151,7 +1151,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T23:49:09.973Z",
+    "last_updated": "2026-11-30T00:34:03.641Z",
     "original_repository_info": {
       "archived": false,
       "description": "📚 给中国律师/法务的一站式开源 AI 工具地图｜200+ 个 gh 核验开源仓·按工作场景分类·能否商用标注｜awesome list",
