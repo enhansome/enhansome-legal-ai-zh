@@ -15,11 +15,11 @@
             "id": 1129468677,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-29T17:01:51Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-01T07:13:45Z",
+            "open_issues": 2,
             "owner": "cat-xierluo",
             "repo": "legal-skills",
-            "stars": 844,
+            "stars": 847,
             "topics": []
           },
           "first_seen": "2026-08-29T01:49:03.285Z"
@@ -159,11 +159,11 @@
             "id": 765083837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T01:27:59Z",
-            "open_issues": 28,
+            "last_commit": "2026-12-01T02:57:14Z",
+            "open_issues": 17,
             "owner": "opendatalab",
             "repo": "MinerU",
-            "stars": 84500,
+            "stars": 84574,
             "topics": [
               "ai4science",
               "document-analysis",
@@ -233,7 +233,7 @@
             "open_issues": 2,
             "owner": "ttttccxxui",
             "repo": "DataInfra-RedactionEverything",
-            "stars": 1135,
+            "stars": 1136,
             "topics": []
           },
           "first_seen": "2026-08-29T01:49:03.285Z"
@@ -275,7 +275,7 @@
             "open_issues": 0,
             "owner": "ZongziForu",
             "repo": "cn-law-hub",
-            "stars": 102,
+            "stars": 103,
             "topics": [
               "agent-skills",
               "china-law",
@@ -325,8 +325,8 @@
             "id": 743162668,
             "language": "Rust",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-23T14:02:17Z",
-            "open_issues": 7,
+            "last_commit": "2026-11-30T08:32:52Z",
+            "open_issues": 8,
             "owner": "cncases",
             "repo": "cases",
             "stars": 1247,
@@ -426,7 +426,7 @@
             "open_issues": 1,
             "owner": "Youchu-lawhub",
             "repo": "cn-litigation-toolkit",
-            "stars": 35,
+            "stars": 36,
             "topics": [
               "agent-skills",
               "chinese-law",
@@ -479,7 +479,7 @@
             "open_issues": 1,
             "owner": "MiaoQichuan",
             "repo": "new-litigation-visualization",
-            "stars": 179,
+            "stars": 180,
             "topics": [
               "agent-skills",
               "chronicle",
@@ -822,11 +822,11 @@
             "id": 1204004374,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T03:59:18Z",
+            "last_commit": "2026-12-01T03:59:44Z",
             "open_issues": 21,
             "owner": "handsomestWei",
             "repo": "patent-disclosure-skill",
-            "stars": 13928,
+            "stars": 13982,
             "topics": [
               "chinese",
               "disclosure",
@@ -849,11 +849,11 @@
             "id": 1129468677,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-29T17:01:51Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-01T07:13:45Z",
+            "open_issues": 2,
             "owner": "cat-xierluo",
             "repo": "legal-skills",
-            "stars": 844,
+            "stars": 847,
             "topics": []
           },
           "first_seen": "2026-08-29T01:49:03.285Z"
@@ -954,8 +954,8 @@
             "id": 47451451,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T12:46:18Z",
-            "open_issues": 130,
+            "last_commit": "2026-12-01T08:27:24Z",
+            "open_issues": 131,
             "owner": "opensanctions",
             "repo": "opensanctions",
             "stars": 887,
@@ -1046,7 +1046,7 @@
             "open_issues": 1,
             "owner": "Youchu-lawhub",
             "repo": "cn-litigation-toolkit",
-            "stars": 35,
+            "stars": 36,
             "topics": [
               "agent-skills",
               "chinese-law",
@@ -1074,11 +1074,11 @@
             "id": 1129468677,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-29T17:01:51Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-01T07:13:45Z",
+            "open_issues": 2,
             "owner": "cat-xierluo",
             "repo": "legal-skills",
-            "stars": 844,
+            "stars": 847,
             "topics": []
           },
           "first_seen": "2026-08-29T01:49:03.285Z"
@@ -1099,7 +1099,7 @@
             "open_issues": 2,
             "owner": "ttttccxxui",
             "repo": "DataInfra-RedactionEverything",
-            "stars": 1135,
+            "stars": 1136,
             "topics": []
           },
           "first_seen": "2026-08-29T01:49:03.285Z"
@@ -1120,7 +1120,7 @@
             "open_issues": 2,
             "owner": "CSlawyer1985",
             "repo": "claude-for-legal-ZH",
-            "stars": 957,
+            "stars": 958,
             "topics": [
               "ai-governance",
               "china-law",
@@ -1151,7 +1151,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:34:03.641Z",
+    "last_updated": "2026-12-01T08:36:48.133Z",
     "original_repository_info": {
       "archived": false,
       "description": "📚 给中国律师/法务的一站式开源 AI 工具地图｜200+ 个 gh 核验开源仓·按工作场景分类·能否商用标注｜awesome list",
@@ -1163,7 +1163,7 @@
       "open_issues": 1,
       "owner": "lilialla",
       "repo": "awesome-legal-ai-zh",
-      "stars": 194,
+      "stars": 195,
       "topics": [
         "awesome",
         "awesome-list",
